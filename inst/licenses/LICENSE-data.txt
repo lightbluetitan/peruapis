@@ -1,0 +1,27 @@
+Licensing Information for PeruAPIs Package
+
+This package, PeruAPIs, includes datasets sourced from various R packages. In order to maintain consistency and clarity, a naming convention has been applied where suffixes are added to the dataset names to indicate the type and format of the datasets. The original content of these datasets has not been altered in any way.
+
+Dataset Licensing Information:
+
+- birds_peru_tbl_df:
+  Originally aves_peru_2025_v3 from the avesperu 0.0.6 package, licensed under MIT + file LICENSE. The dataset name has been changed to 'birds_peru_tbl_df' to indicate that this dataset is a tibble object.
+
+- peru_coastline_df:
+  Originally peru_coastline from the Tivy 0.1.1 package, licensed under MIT + file LICENSE. The dataset name has been changed to 'peru_coastline_df' to indicate that this dataset is a data frame object.
+
+- iscd_education_tbl_df:
+  Originally df_CINE from the CINE 0.1.3 package, licensed under GPL-3. The dataset name has been changed to 'iscd_education_tbl_df' to indicate that this dataset is a tibble object.
+
+- andean_migrants_health_df:
+  Originally peru.df from the s20x 3.1-40 package, licensed under GPL-2 | file LICENSE. The dataset name has been changed to 'andean_migrants_health_df' to indicate that this dataset is a data frame object.
+
+- peru_blank_votes_df:
+  Originally PeruVotes from the PLreg 0.4.1 package, licensed under GPL (>= 3). The dataset name has been changed to 'peru_blank_votes_df' to indicate that this dataset is a data frame object.
+
+
+License
+
+All datasets in this package are provided under the same licenses as their original sources. The licensing information and any specific attribution required for each dataset can be found within their respective packages. Users must adhere to the licensing terms specified by each original source.
+
+The code in this package, PeruAPIs, is licensed under the MIT License. See the LICENSE file in the root directory for details.
